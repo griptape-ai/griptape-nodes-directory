@@ -95,11 +95,11 @@ into a web-only one.
 
 ## Community
 
-- Participate in discussions on the [Griptape Discord](https://discord.gg/griptape) 
+- Participate in discussions on the [Griptape Discord](https://discord.com/invite/rpWWNmgGv9) 
 
 ## Questions?
 
 - Check the documentation (coming soon)
-- Ask in the [#nodes-development](https://discord.com/channels/1096466116672487547/1377978843092226148) channel on the [Griptape Discord](https://discord.gg/griptape)
+- Ask in the [#nodes-development](https://discord.com/channels/1096466116672487547/1377978843092226148) channel on the [Griptape Discord](https://discord.com/invite/rpWWNmgGv9)
 
 Thank you for contributing to Griptape Nodes!
