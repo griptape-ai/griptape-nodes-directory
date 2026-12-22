@@ -78,6 +78,10 @@ If you’re building your own nodes or node libraries, start with the official g
 
   <p align="right"><a href="https://app.nodes.griptape.ai/open#library-management?git=https://github.com/griptape-ai/griptape-nodes-library-scikit-image"><img src="images/add_to_griptape_nodes.png" width="150" alt="Add to Griptape Nodes"></a></p>
 
+- **[Seam Carving](https://github.com/griptape-ai/griptape-nodes-library-seam-carving)** - resize images to new sizes or aspect ratios and remove objects with seam carving, a classic deterministic algorithm that keeps subjects intact while the background absorbs the change — no AI model, runs locally, with paintable protect masks
+
+  <p align="right"><a href="https://nodes.griptape.ai/#library-management?git=https://github.com/griptape-ai/griptape-nodes-library-seam-carving"><img src="images/add_to_griptape_nodes.png" width="150" alt="Add to Griptape Nodes"></a></p>
+
 - **[Topaz Labs](https://github.com/griptape-ai/griptape-nodes-library-topazlabs)** - denoise and enhance images with Topaz Labs models via their API
 
   <p align="right"><a href="https://app.nodes.griptape.ai/open#library-management?git=https://github.com/griptape-ai/griptape-nodes-library-topazlabs"><img src="images/add_to_griptape_nodes.png" width="150" alt="Add to Griptape Nodes"></a></p>
